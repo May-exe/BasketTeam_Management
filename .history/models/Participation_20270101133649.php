@@ -1,0 +1,32 @@
+<?php
+
+class Participation 
+{
+    private string $idRencontre;
+    private string $dateHeure;
+    private string $adversaire;
+    private string $domicile;
+    private int pointsEquipe;
+
+    public function __construct(string $idRencontre, string $numLicenceJoueur, string $role) 
+    {
+        $this->idRencontre = $idRencontre;
+        $this->numLicenceJoueur = $numLicenceJoueur;
+        $this->role = $role;
+    }
+
+    public function getIdRencontre(): string 
+    {
+        return $this->idRencontre;
+    }
+
+    public function getNumLicenceJoueur(): string 
+    {
+        return $this->numLicenceJoueur;
+    }
+
+    public function getRole(): string 
+    {
+        return $this->role;
+    }
+}
